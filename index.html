@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فیلتر انیمه</title>
+    <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/ort.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="msg"></div>
+    <div id="styles"></div>
+    <div>
+        <button id="flip">Flip camera</button>
+        <button id="night">Night mode</button>
+        <button id="quality">Quality: High</button>
+        <button id="torch">Flashlight</button>
+    </div>
+    <div>
+        <button id="snap">Photo</button>
+        <button id="rec">Record</button>
+    </div>
+    <video playsinline muted style="display:none;"></video>
+    <canvas></canvas>
+    <script src="script.js"></script>
+</body>
+</html>
